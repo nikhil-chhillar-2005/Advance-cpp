@@ -1,12 +1,12 @@
 #include<bits/stdc++.h>
 using namespace std;
 // base class
-class vichle{
+class Vehicle{
     public:
     void honk(){
         cout<<"tu tu";
     }
-}
+};
 // derived class
 class Car : public Vehicle {
   public:
