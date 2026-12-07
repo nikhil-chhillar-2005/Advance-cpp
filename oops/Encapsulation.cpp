@@ -20,6 +20,6 @@ class Employee {
 int main() {
   Employee myObj;
   myObj.setSalary(50000);
-  cout << myObj.getSalary();
+  // cout << myObj.getSalary();
   return 0;
 }
