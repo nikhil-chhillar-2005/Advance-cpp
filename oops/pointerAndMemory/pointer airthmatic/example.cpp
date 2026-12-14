@@ -18,7 +18,7 @@ int main() {
 
     cout << "After ptr + 2: " << *ptr << endl;
 
-    ptr--;
+    // ptr--;
 
     cout << "After ptr--: " << *ptr << endl;
 
